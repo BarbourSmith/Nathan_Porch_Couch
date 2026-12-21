@@ -1,13 +1,92 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-3039",
-    "name": "Nathan_Porch_Couch",
-    "topLevel": true,
-    "allAtoms": [],
-    "allConnectors": [],
-    "unitsKey": "Inches",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-3039",
+  "name": "Nathan_Porch_Couch",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-3040",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.2877,
+      "y": 0.4883,
+      "uniqueID": "id-3042",
+      "name": "References",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-3044",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Import",
+          "x": 0.291,
+          "y": 0.3557,
+          "uniqueID": "id-3046",
+          "fileName": "7E761DCA-19D3-4D74-AF39-CF116FAB4E47.png",
+          "name": "Import",
+          "type": "PNG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Nathan_Porch_Couch",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.4173,
+          "y": 0.8019,
+          "uniqueID": "id-3048",
+          "fileName": "9A1FABCD-6885-446C-AE7A-B5EB7933CE16.jpeg",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Nathan_Porch_Couch",
+          "SVGwidth": 10
+        },
+        {
+          "atomType": "Import",
+          "x": 0.6104,
+          "y": 0.7728,
+          "uniqueID": "id-3050",
+          "fileName": "DD8C695A-F7FB-423A-BB32-D7A1F8C1F4E0.jpeg",
+          "name": "Import",
+          "type": "JPG",
+          "repoOwner": "BarbourSmith",
+          "repoName": "Nathan_Porch_Couch",
+          "SVGwidth": 10
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-3046",
+          "ap2ID": "id-3044"
+        }
+      ],
+      "fileTypeVersion": 1
+    }
+  ],
+  "allConnectors": [],
+  "unitsKey": "Inches",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }
