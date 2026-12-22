@@ -13,7 +13,7 @@
 
  # Nathan's porch couch
 
-An L-shaped plywood sectional with three storage drawers, built from the concept sheet in References and placed on the balcony shown in the two photos.
+An L-shaped plywood sectional with three storage drawers, built from the concept sheet in References and placed on the balcony shown in the two photos. It sits in the lamp-wall corner with its back to the house, facing the railing.
 
 ## The balcony, measured from the photos
 
@@ -33,14 +33,23 @@ Expect about 2% error, worst on where the door starts. Before cutting, tape-meas
 
 ## The couch
 
-- The long run is 72 in along the railing and 30 in deep, backrest included. The leg is 26 in wide and 24 in long, along the lamp wall. Overall 72 x 54 in: it fills the balcony from the railing to the door wall with about 1/2 in to spare, and stops about 6 in short of the door frame.
-- Platform 13 in, seat 18 in, backrest top 38 in, back leaning 12 degrees. The levelers add about 3/8 in.
-- Three drawers, 18 in deep, on full-extension slides: two under the long run and one in the leg. The **Drawer_Open** slider opens all three.
-- Changes from the concept sheet, whose numbers don't fit together: a 26 in platform can't hold a 24 in seat cushion plus a back cushion leaning at 12 degrees. So the long run is 30 in deep including the back. The leg is a chaise with no back, as in the sheet's top view, and is 24 in long so the couch stays 54 in deep.
+- The long run is 72 in along the house wall and 28.25 in deep, backrest included. The leg is 26 in wide and 24 in long, along the lamp wall. Overall 72 x 52.25 in.
+- Its back stands 2 in off the house wall, clear of the door sill, and the leg ends 0.3 in short of the railing.
+- Platform 13 in, seat 18 in, backrest top 38 in, back leaning 8 degrees. The levelers add about 3/8 in.
+- Three drawers, 18 in deep, on full-extension slides: two under the long run, opening toward the railing, and one in the leg, opening along the balcony. The **Drawer_Open** slider opens all three.
+- The backrest covers the lower part of the door's left glass panel (32.8 to 72.5 in from the lamp wall). The handle sits at 110 in, so the panel that slides looks like the middle one, which the couch leaves clear. Check that before building.
+
+### Changes from the concept sheet
+
+The sheet's numbers don't fit together: a 26 in platform can't hold a 24 in seat cushion plus a back cushion leaning at 12 degrees. Changes:
+
+- The long run is 28.25 in deep including the back. The leg is a chaise with no back, as in the sheet's top view.
+- The back leans 8 degrees instead of 12. Facing out, a 12 degree back plus the two 24 in cushions needs 54.1 in, which leaves no room for the door sill.
+- To fit three sheets, the deck stops at the backrest. The box's back panel is a 4 in rail, since the back faces the wall, and the dividers are 24.25 in deep.
 
 ## Cutting
 
-38 parts come from four 4 x 8 sheets of 3/4 in exterior plywood. The fourth sheet holds only the two dividers and a rail. G-code is one file per sheet: 1/4 in bit, 3 passes, 0.78 in deep, origin at the sheet's center.
+38 parts come from three 4 x 8 sheets of 3/4 in exterior plywood. G-code is one file per sheet: 1/4 in bit, 3 passes, 0.78 in deep, origin at the sheet's center.
 
 ## Bill of materials
 
@@ -48,18 +57,18 @@ Expect about 2% error, worst on where the door starts. Before cutting, tape-meas
 |---|---|---|---|
 | Sunbrella deep seat cushion set, 24x24x5 seat + 24x20 back, Forest Green | 4 sets (one back spare) | $455.96 | Target |
 | Richelieu 18 in stainless full-extension drawer slides | 3 pairs | $143.07 | Home Depot |
-| 3/4 in exterior plywood, 4 x 8 (Plytanium BC sanded pine; check the stamp says Exterior) | 4 sheets | $186.60 | Home Depot |
+| 3/4 in exterior plywood, 4 x 8 (Plytanium BC sanded pine; check the stamp says Exterior) | 3 sheets | $139.95 | Home Depot |
 | Minwax Helmsman spar urethane, satin | 3 qt | $68.64 | Walmart |
 | Deckmate #8 x 1-5/8 in deck screws, 1 lb box | 2 | $21.94 | Home Depot |
 | Rockler plastic leveler glides, 4-pack | 2 | $11.18 | Rockler |
 | 5/16 in T-nuts, 8-pack | 1 | $3.19 | Rockler |
 | Titebond III wood glue, 16 oz | 1 | $8.49 | Rockler |
 
-About $899 in all, with links in the bill of materials. A cheaper cushion set (Arden, $49.99) has 25 in wide backs, which overfill the 72 in backrest.
+About $852 in all, with links in the bill of materials. A cheaper cushion set (Arden, $49.99) has 25 in wide backs, which overfill the 72 in backrest.
 
 ## Assembly
 
-1. Long base: glue and screw the end panels to the back panel, dividers and deck, then the front rails and corner front. Fit the backrest panel between the end panels' slopes, resting on the deck.
+1. Long base: glue and screw the end panels to the back rail, dividers and deck, then the front rails and corner front. Fit the backrest panel between the end panels' slopes, resting on the deck's back edge.
 2. Leg: build it and screw it to the long base's front at the lamp-wall end.
 3. Glue a leveler block into each bottom corner, press in the T-nuts and thread in the levelers.
 4. Build the drawer boxes. Mount the slides on the dividers and end panel (long run), and on the leg end and corner front (leg).
@@ -68,8 +77,7 @@ About $899 in all, with links in the bill of materials. A cheaper cushion set (A
 ## Notes
 
 - The leg drawer and the long-run drawer next to it open into the same inside corner, so open one at a time.
-- The wall outlet ends up behind the leg's outer side. Cut an access hole if it's needed.
-- The long-run drawers open into the 24 in walkway in front of the sliding door.
+- The wall outlet ends up behind the long run's end panel. Cut an access hole if it's needed.
 
 __GEOMETRY_INPUT__
 

@@ -2690,7 +2690,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 30
+                      "ioValue": 28.25
                     }
                   ]
                 },
@@ -2726,7 +2726,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 39
+                      "ioValue": 38.125
                     },
                     {
                       "name": "zDist",
@@ -2854,7 +2854,7 @@
                         },
                         {
                           "name": "x-axis degrees",
-                          "ioValue": -12
+                          "ioValue": -8
                         },
                         {
                           "name": "y-axis degrees",
@@ -2882,11 +2882,11 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 24.1988
+                          "ioValue": 25.39025
                         },
                         {
                           "name": "zDist",
-                          "ioValue": -2.4048
+                          "ioValue": -4.0219
                         }
                       ]
                     },
@@ -3058,7 +3058,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 30
+                      "ioValue": 25
                     }
                   ]
                 },
@@ -3094,7 +3094,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 39
+                      "ioValue": 36.5
                     },
                     {
                       "name": "zDist",
@@ -3148,7 +3148,7 @@
               "x": 0.15,
               "y": 0.45,
               "uniqueID": "id-3681",
-              "name": "Back Panel",
+              "name": "Back Rail",
               "topLevel": false,
               "allAtoms": [
                 {
@@ -3191,7 +3191,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 12.25
+                      "ioValue": 4
                     }
                   ]
                 },
@@ -3211,11 +3211,11 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 53.625
+                      "ioValue": 48.625
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0
+                      "ioValue": 8.25
                     }
                   ]
                 },
@@ -3292,7 +3292,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 29.25
+                      "ioValue": 24.25
                     }
                   ]
                 },
@@ -3324,11 +3324,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 25.625
+                      "ioValue": 46.375
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 38.625
+                      "ioValue": 36.125
                     },
                     {
                       "name": "zDist",
@@ -3389,7 +3389,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 23
+                  "ioValue": -23
                 },
                 {
                   "name": "yDist",
@@ -3719,7 +3719,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 13
+                          "ioValue": 59
                         },
                         {
                           "name": "yDist",
@@ -3972,7 +3972,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 25.4
+                  "ioValue": 25.14
                 }
               ]
             },
@@ -3988,7 +3988,7 @@
                 },
                 {
                   "name": "x-axis degrees",
-                  "ioValue": -12
+                  "ioValue": -8
                 },
                 {
                   "name": "y-axis degrees",
@@ -4016,11 +4016,11 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 48.32
+                  "ioValue": 48.365
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 13.078
+                  "ioValue": 13.0522
                 }
               ]
             },
@@ -4154,7 +4154,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 13
+                      "ioValue": 59
                     },
                     {
                       "name": "yDist",
@@ -4271,7 +4271,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0.375
+                      "ioValue": 71.625
                     },
                     {
                       "name": "yDist",
@@ -4388,7 +4388,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 13.375
+                      "ioValue": 58.625
                     },
                     {
                       "name": "yDist",
@@ -4505,7 +4505,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 25.625
+                      "ioValue": 46.375
                     },
                     {
                       "name": "yDist",
@@ -4622,7 +4622,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 25.625
+                      "ioValue": 46.375
                     },
                     {
                       "name": "yDist",
@@ -7104,7 +7104,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 37.125
+                  "ioValue": 34.875
                 },
                 {
                   "name": "yDist",
@@ -7129,7 +7129,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 60.125
+                  "ioValue": 11.875
                 },
                 {
                   "name": "yDist",
@@ -7162,7 +7162,7 @@
                 },
                 {
                   "name": "z-axis degrees",
-                  "ioValue": 90
+                  "ioValue": -90
                 }
               ]
             },
@@ -7178,8 +7178,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 26,
-                  "currentEquation": "26 + Drawer_Open"
+                  "ioValue": 46,
+                  "currentEquation": "46 - Drawer_Open"
                 },
                 {
                   "name": "yDist",
@@ -7752,7 +7752,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 13
+                      "ioValue": 59
                     },
                     {
                       "name": "yDist",
@@ -8200,7 +8200,7 @@
                     },
                     {
                       "name": "x-axis degrees",
-                      "ioValue": -12
+                      "ioValue": -8
                     },
                     {
                       "name": "y-axis degrees",
@@ -8228,11 +8228,11 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 46.4524
+                      "ioValue": 46.1499
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 18.1198
+                      "ioValue": 17.9479
                     }
                   ]
                 },
@@ -8252,11 +8252,11 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 46.4524
+                      "ioValue": 46.1499
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 18.1198
+                      "ioValue": 17.9479
                     }
                   ]
                 },
@@ -8276,11 +8276,11 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 46.4524
+                      "ioValue": 46.1499
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 18.1198
+                      "ioValue": 17.9479
                     }
                   ]
                 },
@@ -9012,7 +9012,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 52
+                  "ioValue": 50.5
                 },
                 {
                   "name": "zDist",
@@ -9036,7 +9036,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 52
+                  "ioValue": 50.5
                 },
                 {
                   "name": "zDist",
@@ -9104,11 +9104,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 50.25
+                  "ioValue": 21.75
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 52
+                  "ioValue": 46.5
                 },
                 {
                   "name": "zDist",
@@ -9128,7 +9128,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 50.25
+                  "ioValue": 21.75
                 },
                 {
                   "name": "yDist",
@@ -9152,7 +9152,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 2
+                  "ioValue": 70
                 },
                 {
                   "name": "yDist",
@@ -9176,7 +9176,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 24
+                  "ioValue": 48
                 },
                 {
                   "name": "yDist",
@@ -9789,11 +9789,11 @@
         },
         {
           "name": "xDist",
-          "ioValue": 0.5
+          "ioValue": 72.5
         },
         {
           "name": "yDist",
-          "ioValue": 0.3
+          "ioValue": 54.3
         },
         {
           "name": "zDist",
@@ -9838,8 +9838,8 @@
           "faceCount": 6,
           "faceNormal": [
             0,
-            -0.9781476007338057,
-            0.20791169081775931
+            -0.9902680687415704,
+            0.13917310096006544
           ]
         },
         {
@@ -9879,10 +9879,10 @@
           ]
         },
         {
-          "downwardFaceIndex": 2,
+          "downwardFaceIndex": 4,
           "faceCount": 11,
           "faceNormal": [
-            1,
+            -1,
             0,
             0
           ]
@@ -10062,8 +10062,17 @@
           "downwardFaceIndex": 11,
           "faceCount": 12,
           "faceNormal": [
+            1,
+            1.1102230246251565e-16,
+            0
+          ]
+        },
+        {
+          "downwardFaceIndex": 1,
+          "faceCount": 6,
+          "faceNormal": [
+            1.1102230246251565e-16,
             -1,
-            1.1102230246251565e-16,
             0
           ]
         },
@@ -10072,16 +10081,7 @@
           "faceCount": 6,
           "faceNormal": [
             1.1102230246251565e-16,
-            1,
-            0
-          ]
-        },
-        {
-          "downwardFaceIndex": 1,
-          "faceCount": 6,
-          "faceNormal": [
-            1.1102230246251565e-16,
-            1,
+            -1,
             0
           ]
         },
@@ -10089,7 +10089,7 @@
           "downwardFaceIndex": 0,
           "faceCount": 6,
           "faceNormal": [
-            1,
+            -1,
             -1.1102230246251565e-16,
             0
           ]
@@ -10203,21 +10203,53 @@
         },
         {
           "name": "Orientations",
-          "ioValue": 16
+          "ioValue": 8
         },
         {
           "name": "Search Time (minutes)",
-          "ioValue": 4
+          "ioValue": 3
         }
       ],
       "placements": [
         [
           {
-            "id": 24,
+            "id": 1,
             "rotate": 0,
             "translate": {
-              "x": 8.739999771118164,
-              "y": 10.369999885559082
+              "x": 14.619999885559082,
+              "y": 19.5
+            }
+          },
+          {
+            "id": 29,
+            "rotate": 270,
+            "translate": {
+              "x": 16.029998779296875,
+              "y": 22.75
+            }
+          },
+          {
+            "id": 10,
+            "rotate": 90,
+            "translate": {
+              "x": 40.39999771118164,
+              "y": 26.489999771118164
+            }
+          },
+          {
+            "id": 9,
+            "rotate": 90,
+            "translate": {
+              "x": 41.98999786376953,
+              "y": 9.760000228881836
+            }
+          },
+          {
+            "id": 24,
+            "rotate": 180,
+            "translate": {
+              "x": 62.650001525878906,
+              "y": 24.360000610351562
             }
           },
           {
@@ -10225,143 +10257,111 @@
             "rotate": 270,
             "translate": {
               "x": 35.75,
-              "y": 27.360000610351562
+              "y": 41.4900016784668
             }
           },
           {
-            "id": 5,
-            "rotate": 270,
+            "id": 19,
+            "rotate": 180,
             "translate": {
-              "x": 32.61000061035156,
-              "y": 14.119999885559082
+              "x": 80.1500015258789,
+              "y": 29.130001068115234
             }
           },
           {
-            "id": 9,
+            "id": 6,
             "rotate": 90,
             "translate": {
-              "x": 59.72999954223633,
-              "y": 6.019999980926514
-            }
-          },
-          {
-            "id": 11,
-            "rotate": 315,
-            "translate": {
-              "x": 79.96565246582031,
-              "y": 20.147748947143555
-            }
-          },
-          {
-            "id": 8,
-            "rotate": 270,
-            "translate": {
-              "x": 35.75,
-              "y": 35.849998474121094
-            }
-          },
-          {
-            "id": 7,
-            "rotate": 90,
-            "translate": {
-              "x": 35.749996185302734,
-              "y": 39.21999740600586
+              "x": 67.3499984741211,
+              "y": 7.369999885559082
             }
           },
           {
             "id": 16,
-            "rotate": 90,
-            "translate": {
-              "x": 26.610000610351562,
-              "y": 4.010000228881836
-            }
-          },
-          {
-            "id": 18,
-            "rotate": 90,
-            "translate": {
-              "x": 81.87000274658203,
-              "y": 36.95000076293945
-            }
-          },
-          {
-            "id": 26,
             "rotate": 270,
             "translate": {
-              "x": 56.849998474121094,
-              "y": 17.25
+              "x": 11.75,
+              "y": 35.5
+            }
+          },
+          {
+            "id": 21,
+            "rotate": 90,
+            "translate": {
+              "x": 80.62000274658203,
+              "y": 43
+            }
+          },
+          {
+            "id": 33,
+            "rotate": 315,
+            "translate": {
+              "x": 23.117868423461914,
+              "y": 36.742740631103516
+            }
+          },
+          {
+            "id": 34,
+            "rotate": 90,
+            "translate": {
+              "x": 30.979999542236328,
+              "y": 3.760000228881836
+            }
+          },
+          {
+            "id": 22,
+            "rotate": 180,
+            "translate": {
+              "x": 83.45999908447266,
+              "y": 9.639999389648438
+            }
+          },
+          {
+            "id": 32,
+            "rotate": 90,
+            "translate": {
+              "x": 34.47999954223633,
+              "y": 3.760000228881836
+            }
+          },
+          {
+            "id": 31,
+            "rotate": 90,
+            "translate": {
+              "x": 37.97999954223633,
+              "y": 3.760000228881836
+            }
+          },
+          {
+            "id": 30,
+            "rotate": 45,
+            "translate": {
+              "x": 41.97726058959961,
+              "y": 3.237867832183838
             }
           },
           {
             "id": 37,
             "rotate": 0,
             "translate": {
-              "x": 37.470001220703125,
-              "y": 5.75
-            }
-          },
-          {
-            "id": 32,
-            "rotate": 0,
-            "translate": {
-              "x": 37.470001220703125,
-              "y": 2.25
-            }
-          },
-          {
-            "id": 30,
-            "rotate": 180,
-            "translate": {
-              "x": 40.970001220703125,
-              "y": 5.75
-            }
-          },
-          {
-            "id": 31,
-            "rotate": 180,
-            "translate": {
-              "x": 40.970001220703125,
-              "y": 2.25
-            }
-          },
-          {
-            "id": 36,
-            "rotate": 0,
-            "translate": {
-              "x": 44.45000076293945,
-              "y": 5.75
+              "x": 45.97999954223633,
+              "y": 3.759999990463257
             }
           },
           {
             "id": 35,
             "rotate": 90,
             "translate": {
-              "x": 73.24000549316406,
-              "y": 31.700000762939453
+              "x": 49.47999954223633,
+              "y": 3.760000228881836
             }
           },
           {
-            "id": 14,
+            "id": 36,
             "rotate": 90,
             "translate": {
-              "x": 12.500000953674316,
-              "y": 42.56999969482422
-            }
-          },
-          {
-            "id": 34,
-            "rotate": 270,
-            "translate": {
-              "x": 26.75,
-              "y": 42.459999084472656
-            }
-          },
-          {
-            "id": 33,
-            "rotate": 0,
-            "translate": {
-              "x": 30.239999771118164,
-              "y": 42.459999084472656
+              "x": 55.64999771118164,
+              "y": 37.25
             }
           }
         ],
@@ -10371,55 +10371,71 @@
             "rotate": 90,
             "translate": {
               "x": 35.749996185302734,
-              "y": 13.199999809265137
+              "y": 13.069999694824219
             }
           },
           {
-            "id": 1,
-            "rotate": 225,
+            "id": 2,
+            "rotate": 180,
             "translate": {
-              "x": 69.27110290527344,
-              "y": 28.258371353149414
+              "x": 62.03999710083008,
+              "y": 20.639999389648438
             }
           },
           {
-            "id": 29,
+            "id": 7,
+            "rotate": 90,
+            "translate": {
+              "x": 35.749996185302734,
+              "y": 41.62999725341797
+            }
+          },
+          {
+            "id": 23,
+            "rotate": 180,
+            "translate": {
+              "x": 80.13999938964844,
+              "y": 10.370000839233398
+            }
+          },
+          {
+            "id": 8,
+            "rotate": 90,
+            "translate": {
+              "x": 35.749996185302734,
+              "y": 44.97999954223633
+            }
+          },
+          {
+            "id": 11,
             "rotate": 270,
             "translate": {
-              "x": 10.869999885559082,
-              "y": 35.150001525878906
+              "x": 12.5,
+              "y": 33.5
+            }
+          },
+          {
+            "id": 15,
+            "rotate": 0,
+            "translate": {
+              "x": 80.83000183105469,
+              "y": 32.30000305175781
+            }
+          },
+          {
+            "id": 27,
+            "rotate": 90,
+            "translate": {
+              "x": 34.119998931884766,
+              "y": 36.62999725341797
             }
           },
           {
             "id": 28,
-            "rotate": 180,
-            "translate": {
-              "x": 81.58999633789062,
-              "y": 10.870000839233398
-            }
-          },
-          {
-            "id": 19,
-            "rotate": 270,
-            "translate": {
-              "x": 32.11000061035156,
-              "y": 35.150001525878906
-            }
-          },
-          {
-            "id": 20,
             "rotate": 0,
             "translate": {
-              "x": 83.66999816894531,
-              "y": 33.30000305175781
-            }
-          },
-          {
-            "id": 17,
-            "rotate": 0,
-            "translate": {
-              "x": 88.56999969482422,
-              "y": 12.619999885559082
+              "x": 88.48999786376953,
+              "y": 10.869999885559082
             }
           }
         ],
@@ -10429,97 +10445,79 @@
             "rotate": 270,
             "translate": {
               "x": 35.75,
-              "y": 15.489999771118164
+              "y": 12.989999771118164
             }
           },
           {
-            "id": 6,
+            "id": 20,
             "rotate": 90,
             "translate": {
-              "x": 15.120000839233398,
-              "y": 37.61000061035156
+              "x": 11.559999465942383,
+              "y": 30.160001754760742
+            }
+          },
+          {
+            "id": 5,
+            "rotate": 270,
+            "translate": {
+              "x": 35.73999786376953,
+              "y": 32.61000061035156
+            }
+          },
+          {
+            "id": 18,
+            "rotate": 90,
+            "translate": {
+              "x": 58.720001220703125,
+              "y": 29.489999771118164
+            }
+          },
+          {
+            "id": 17,
+            "rotate": 270,
+            "translate": {
+              "x": 57.470001220703125,
+              "y": 36.470001220703125
             }
           },
           {
             "id": 12,
-            "rotate": 270,
+            "rotate": 180,
             "translate": {
-              "x": 43.36000061035156,
-              "y": 37.61000061035156
+              "x": 78.12000274658203,
+              "y": 13.120000839233398
             }
           },
           {
-            "id": 15,
-            "rotate": 270,
+            "id": 26,
+            "rotate": 90,
             "translate": {
-              "x": 68.04000091552734,
-              "y": 35.15999984741211
+              "x": 75.70999908447266,
+              "y": 36.47999954223633
             }
           },
           {
             "id": 25,
-            "rotate": 0,
+            "rotate": 180,
             "translate": {
-              "x": 75.66000366210938,
-              "y": 18.920000076293945
+              "x": 88.90999603271484,
+              "y": 21.42999839782715
             }
           },
           {
-            "id": 21,
+            "id": 14,
             "rotate": 270,
             "translate": {
-              "x": 65.5999984741211,
-              "y": 42.820003509521484
+              "x": 12.5,
+              "y": 41.099998474121094
             }
           },
           {
             "id": 13,
-            "rotate": 0,
-            "translate": {
-              "x": 81.33000183105469,
-              "y": 12.5
-            }
-          }
-        ],
-        [
-          {
-            "id": 2,
-            "rotate": 315,
-            "translate": {
-              "x": 13.90878963470459,
-              "y": 21.701107025146484
-            }
-          },
-          {
-            "id": 10,
-            "rotate": 225,
-            "translate": {
-              "x": 50.93557357788086,
-              "y": 18.167953491210938
-            }
-          },
-          {
-            "id": 27,
-            "rotate": 90,
-            "translate": {
-              "x": 23.56999969482422,
-              "y": 3.489999771118164
-            }
-          },
-          {
-            "id": 23,
             "rotate": 270,
             "translate": {
-              "x": 33.87999725341797,
-              "y": 33.77000045776367
-            }
-          },
-          {
-            "id": 22,
-            "rotate": 270,
-            "translate": {
-              "x": 24.119998931884766,
-              "y": 10.479999542236328
+              "x": 37.5,
+              "y": 41.46000289916992
             }
           }
         ]
@@ -10611,8 +10609,34 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# Nathan's porch couch\n\nAn L-shaped plywood sectional with three storage drawers, built from the concept sheet in References and placed on the balcony shown in the two photos.\n\n## The balcony, measured from the photos\n\nBoth photos were solved together (iPhone XS Max, 26 mm lens) and checked by drawing the model back onto each photo, which lines up to about 12 px. The scale comes from the sliding door frame (81.3 in). It is cross-checked by the 4 ft rag rug (47.9 in), the railing (36.0 in) and a 20 in toolbox (20.1 in).\n\n| Feature | Inches |\n|---|---|\n| Length, lamp wall to window wall | 168 |\n| Depth, door wall to the railing slats | 54.6 |\n| Railing height | 36 |\n| Ceiling (soffit) | 99.7 |\n| Sliding door, from the lamp wall | 32.8 to 153, 81 tall |\n| Column on the railing, from the lamp wall | 88 to 93 |\n| Wall outlet on the lamp wall | 20 from the door wall, 13 up |\n\nExpect about 2% error, worst on where the door starts. Before cutting, tape-measure the depth (door wall to the inside of the railing slats) and the distance from the lamp wall to the door frame.\n\n## The couch\n\n- The long run is 72 in along the railing and 30 in deep, backrest included. The leg is 26 in wide and 24 in long, along the lamp wall. Overall 72 x 54 in: it fills the balcony from the railing to the door wall with about 1/2 in to spare, and stops about 6 in short of the door frame.\n- Platform 13 in, seat 18 in, backrest top 38 in, back leaning 12 degrees. The levelers add about 3/8 in.\n- Three drawers, 18 in deep, on full-extension slides: two under the long run and one in the leg. The **Drawer_Open** slider opens all three.\n- Changes from the concept sheet, whose numbers don't fit together: a 26 in platform can't hold a 24 in seat cushion plus a back cushion leaning at 12 degrees. So the long run is 30 in deep including the back. The leg is a chaise with no back, as in the sheet's top view, and is 24 in long so the couch stays 54 in deep.\n\n## Cutting\n\n38 parts come from four 4 x 8 sheets of 3/4 in exterior plywood. The fourth sheet holds only the two dividers and a rail. G-code is one file per sheet: 1/4 in bit, 3 passes, 0.78 in deep, origin at the sheet's center.\n\n## Bill of materials\n\n| Item | Qty | Cost | Source |\n|---|---|---|---|\n| Sunbrella deep seat cushion set, 24x24x5 seat + 24x20 back, Forest Green | 4 sets (one back spare) | $455.96 | Target |\n| Richelieu 18 in stainless full-extension drawer slides | 3 pairs | $143.07 | Home Depot |\n| 3/4 in exterior plywood, 4 x 8 (Plytanium BC sanded pine; check the stamp says Exterior) | 4 sheets | $186.60 | Home Depot |\n| Minwax Helmsman spar urethane, satin | 3 qt | $68.64 | Walmart |\n| Deckmate #8 x 1-5/8 in deck screws, 1 lb box | 2 | $21.94 | Home Depot |\n| Rockler plastic leveler glides, 4-pack | 2 | $11.18 | Rockler |\n| 5/16 in T-nuts, 8-pack | 1 | $3.19 | Rockler |\n| Titebond III wood glue, 16 oz | 1 | $8.49 | Rockler |\n\nAbout $899 in all, with links in the bill of materials. A cheaper cushion set (Arden, $49.99) has 25 in wide backs, which overfill the 72 in backrest.\n\n## Assembly\n\n1. Long base: glue and screw the end panels to the back panel, dividers and deck, then the front rails and corner front. Fit the backrest panel between the end panels' slopes, resting on the deck.\n2. Leg: build it and screw it to the long base's front at the lamp-wall end.\n3. Glue a leveler block into each bottom corner, press in the T-nuts and thread in the levelers.\n4. Build the drawer boxes. Mount the slides on the dividers and end panel (long run), and on the leg end and corner front (leg).\n5. Seal every face and edge with three coats of spar urethane, especially the bottom edges.\n\n## Notes\n\n- The leg drawer and the long-run drawer next to it open into the same inside corner, so open one at a time.\n- The wall outlet ends up behind the leg's outer side. Cut an access hole if it's needed.\n- The long-run drawers open into the 24 in walkway in front of the sliding door.",
+      "readMeText": "# Nathan's porch couch\n\nAn L-shaped plywood sectional with three storage drawers, built from the concept sheet in References and placed on the balcony shown in the two photos. It sits in the lamp-wall corner with its back to the house, facing the railing.\n\n## The balcony, measured from the photos\n\nBoth photos were solved together (iPhone XS Max, 26 mm lens) and checked by drawing the model back onto each photo, which lines up to about 12 px. The scale comes from the sliding door frame (81.3 in). It is cross-checked by the 4 ft rag rug (47.9 in), the railing (36.0 in) and a 20 in toolbox (20.1 in).\n\n| Feature | Inches |\n|---|---|\n| Length, lamp wall to window wall | 168 |\n| Depth, door wall to the railing slats | 54.6 |\n| Railing height | 36 |\n| Ceiling (soffit) | 99.7 |\n| Sliding door, from the lamp wall | 32.8 to 153, 81 tall |\n| Column on the railing, from the lamp wall | 88 to 93 |\n| Wall outlet on the lamp wall | 20 from the door wall, 13 up |\n\nExpect about 2% error, worst on where the door starts. Before cutting, tape-measure the depth (door wall to the inside of the railing slats) and the distance from the lamp wall to the door frame.\n\n## The couch\n\n- The long run is 72 in along the house wall and 28.25 in deep, backrest included. The leg is 26 in wide and 24 in long, along the lamp wall. Overall 72 x 52.25 in.\n- Its back stands 2 in off the house wall, clear of the door sill, and the leg ends 0.3 in short of the railing.\n- Platform 13 in, seat 18 in, backrest top 38 in, back leaning 8 degrees. The levelers add about 3/8 in.\n- Three drawers, 18 in deep, on full-extension slides: two under the long run, opening toward the railing, and one in the leg, opening along the balcony. The **Drawer_Open** slider opens all three.\n- The backrest covers the lower part of the door's left glass panel (32.8 to 72.5 in from the lamp wall). The handle sits at 110 in, so the panel that slides looks like the middle one, which the couch leaves clear. Check that before building.\n\n### Changes from the concept sheet\n\nThe sheet's numbers don't fit together: a 26 in platform can't hold a 24 in seat cushion plus a back cushion leaning at 12 degrees. Changes:\n\n- The long run is 28.25 in deep including the back. The leg is a chaise with no back, as in the sheet's top view.\n- The back leans 8 degrees instead of 12. Facing out, a 12 degree back plus the two 24 in cushions needs 54.1 in, which leaves no room for the door sill.\n- To fit three sheets, the deck stops at the backrest. The box's back panel is a 4 in rail, since the back faces the wall, and the dividers are 24.25 in deep.\n\n## Cutting\n\n38 parts come from three 4 x 8 sheets of 3/4 in exterior plywood. G-code is one file per sheet: 1/4 in bit, 3 passes, 0.78 in deep, origin at the sheet's center.\n\n## Bill of materials\n\n| Item | Qty | Cost | Source |\n|---|---|---|---|\n| Sunbrella deep seat cushion set, 24x24x5 seat + 24x20 back, Forest Green | 4 sets (one back spare) | $455.96 | Target |\n| Richelieu 18 in stainless full-extension drawer slides | 3 pairs | $143.07 | Home Depot |\n| 3/4 in exterior plywood, 4 x 8 (Plytanium BC sanded pine; check the stamp says Exterior) | 3 sheets | $139.95 | Home Depot |\n| Minwax Helmsman spar urethane, satin | 3 qt | $68.64 | Walmart |\n| Deckmate #8 x 1-5/8 in deck screws, 1 lb box | 2 | $21.94 | Home Depot |\n| Rockler plastic leveler glides, 4-pack | 2 | $11.18 | Rockler |\n| 5/16 in T-nuts, 8-pack | 1 | $3.19 | Rockler |\n| Titebond III wood glue, 16 oz | 1 | $8.49 | Rockler |\n\nAbout $852 in all, with links in the bill of materials. A cheaper cushion set (Arden, $49.99) has 25 in wide backs, which overfill the 72 in backrest.\n\n## Assembly\n\n1. Long base: glue and screw the end panels to the back rail, dividers and deck, then the front rails and corner front. Fit the backrest panel between the end panels' slopes, resting on the deck's back edge.\n2. Leg: build it and screw it to the long base's front at the lamp-wall end.\n3. Glue a leveler block into each bottom corner, press in the T-nuts and thread in the levelers.\n4. Build the drawer boxes. Mount the slides on the dividers and end panel (long run), and on the leg end and corner front (leg).\n5. Seal every face and edge with three coats of spar urethane, especially the bottom edges.\n\n## Notes\n\n- The leg drawer and the long-run drawer next to it open into the same inside corner, so open one at a time.\n- The wall outlet ends up behind the long run's end panel. Cut an access hole if it's needed.",
       "global": true
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.42,
+      "y": 0.6,
+      "uniqueID": "id-6559",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 180
+        }
+      ]
     }
   ],
   "allConnectors": [
@@ -10629,12 +10653,12 @@
     {
       "ap2Name": "geometry",
       "ap1ID": "id-3509",
-      "ap2ID": "id-5052"
+      "ap2ID": "id-5089"
     },
     {
       "ap2Name": "geometry",
       "ap1ID": "id-3509",
-      "ap2ID": "id-5089"
+      "ap2ID": "id-6559"
     },
     {
       "ap2Name": "Shape2",
@@ -10660,6 +10684,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-5095",
       "ap2ID": "id-5111"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-6559",
+      "ap2ID": "id-5052"
     }
   ],
   "unitsKey": "Inches",
