@@ -2,4 +2,11 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Total: |0|$0.00| |
+|Richelieu 18 in stainless full-extension side-mount drawer slides, pair (TU304170450)|3|$143.07|https://www.homedepot.com/p/328262311|
+|Deckmate #8 x 1-5/8 in star flat-head deck screws, 1 lb box (124)|2|$21.94|https://www.homedepot.com/p/Deckmate-8-x-1-5-8-in-Star-Flat-Head-Wood-Deck-Screw-1-lb-Box-124-Piece-115976/306587141|
+|Rockler plastic leveler glides #24257, 4-pack|2|$11.20|https://www.rockler.com/plastic-leveler-glides|
+|5/16 in T-nuts for the leveler glides, 8-pack (Rockler)|1|$3.20|https://www.rockler.com/plastic-leveler-glides|
+|Titebond III Ultimate waterproof wood glue, 16 oz|1|$8.49|https://www.rockler.com/titebondtrade-iii-ultimate-wood-glue-optional-sizes|
+|Sunbrella deep seat cushion set, 24x24x5 seat + 24x20 back, Forest Green (Kensington Garden)|4|$455.96|https://www.target.com/p/kensington-garden-2pc-deep-seat-outdoor-cushion-sets-forest-green/-/A-52298045|
+|Minwax Helmsman spar urethane, satin, 1 qt|3|$68.64|https://www.walmart.com/ip/17253538|
+|Total: |16|$712.50| |
