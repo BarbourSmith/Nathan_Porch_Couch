@@ -71,5 +71,7 @@ About $899 in all, with links in the bill of materials. A cheaper cushion set (A
 - The wall outlet ends up behind the leg's outer side. Cut an access hole if it's needed.
 - The long-run drawers open into the 24 in walkway in front of the sliding door.
 
+__GEOMETRY_INPUT__
+
 
 
