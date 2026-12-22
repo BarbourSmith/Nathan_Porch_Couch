@@ -10180,8 +10180,8 @@
     },
     {
       "atomType": "CutLayout",
-      "x": 0.7,
-      "y": 0.35,
+      "x": 0.7011,
+      "y": 0.3751,
       "uniqueID": "id-5095",
       "name": "Cut Layout",
       "ioValues": [
@@ -10191,7 +10191,8 @@
         },
         {
           "name": "Sheet Width",
-          "ioValue": 96
+          "ioValue": 96,
+          "currentEquation": "96"
         },
         {
           "name": "Sheet Height",
